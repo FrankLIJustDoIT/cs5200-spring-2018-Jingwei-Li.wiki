@@ -43,7 +43,7 @@ confirm delivery process with seller, respond with delivery process with buyer.
 **Domain to domain relationship**
 * Category: one category has none or many stores, one category has none or many products.
 * Store: one store has none or many products, one store has one or many categories.
-* Product: one product has one or many categories, one product can be sold from one or many stores.
+* Product: one product has one or many categories, one product is sold from one or many stores.
 * Shopping Cart: one cart has none or many products.
 * Order: one order has one order details, one order has one shipping information.
 * Order Details: one order details is from one order.
