@@ -34,7 +34,7 @@ confirm delivery process with seller, respond with delivery process with buyer
 * Normal buyer: a vip buyer can view category page,  store page, product page, add a new product to cart, delete an item from cart,  checkout out and check delivery process.
 * Vip buyer: all privileges of normal buyer , get product promotion and choose fast delivery method.
 * Seller: view category page, store page and product page, add, edit and delete a product to store.
-* Delivery Company: confirm a shipping information, report delivery process.
+* Delivery Company: confirm a shipping information, edit shipment status, edit delivery status.
 
 **Domain to domain relationship:**
 * Category: one category has none or many stores, one category has  none or many products
