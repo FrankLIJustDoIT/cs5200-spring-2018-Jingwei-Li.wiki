@@ -1,6 +1,6 @@
 **HappyMall**
 
-**Problem Statement:** HappyMall Marketplace facilitates consumer-to-consumer retail by providing a platform for small businesses and individual entrepreneurs to open online stores.Sellers are able to post goods for sale either through a fixed price or auction. The majority of the products are new merchandise sold at fixed prices or auction. Auctions make up a small percentage of transactions. . Buyers can assess seller backgrounds by information available on the site, such as ratings. Buyers can also choose different delivery according to their status(VIP
+**Problem Statement:** HappyMall Marketplace facilitates consumer-to-consumer retail by providing a platform for small businesses and individual entrepreneurs to open online stores.Sellers are able to post goods for sale either through a fixed price or auction. The majority of the products are new merchandise sold at fixed prices or auction. Auctions make up a small percentage of transactions. Buyers can assess seller backgrounds by information available on the site, such as ratings. Buyers can also choose different delivery according to their status(VIP
 or normal).
 
 **API: Amazon Product Advertising API**
@@ -9,7 +9,7 @@ The API exposes Amazon's product data and e-commerce functionality. This allows 
 In our case, we are going to retrieve top advertising products and present them in our home page. We are going to retrieve the product information and embed into our App when sellers add new products. We are going to retrieve promotion information and provide VIP buys with those auctions.
 
 **Domain Objects:**
-Category, Store, Product, Shopping Cart, Order, Order Details, Shipping Information
+Category, Store, Product, Shopping Cart, Order, Order Details, Shipping Information, Message
 
 **Human Users:**
 normal buyer, VIP buyer, seller, delivery company
@@ -44,5 +44,6 @@ confirm delivery process with seller, respond with delivery process with buyer
 * Order: one order has one order details, one order has one shipping information.
 * Order Details: one order details is from one order .
 * Shipping Information: one shipping information is from one order.
+
 
 
