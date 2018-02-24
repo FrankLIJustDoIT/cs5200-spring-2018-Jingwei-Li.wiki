@@ -1,3 +1,3 @@
 **Class Diagram**
 
-![](https://www.lucidchart.com/documents/view/99d0d9f6-1662-425f-92bf-1380cda9ad80/0)
+![](https://www.lucidchart.com/publicSegments/view/67b5b764-46df-49af-b910-e4b11e48d894/image.png)
