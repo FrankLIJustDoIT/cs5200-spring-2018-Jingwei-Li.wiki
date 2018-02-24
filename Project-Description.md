@@ -7,8 +7,7 @@ or normal).
 The API exposes Amazon's product data and e-commerce functionality. This allows developers, web site publishers and others to leverage the Amazon Product Discovery features that Amazon uses to power its own business, and potentially make money as an Amazon affiliate. Additionally, the API has features allowing developers to advertise products, let users search for Amazon products and help users discover Amazon products. 
 In our case, we are going to retrieve top advertising products and present them in our home page. We are going to retrieve the product information and embed into our App when sellers add new products. We are going to retrieve promotion information and provide VIP buys with those auctions.
 
-**User Roles:**
-Domain Objects:
+**Domain Objects:**
 Category, Store, Product, Shopping Cart, Order, Order Details, Shipping Information
 
 **Human Users:**
